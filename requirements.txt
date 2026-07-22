@@ -1,0 +1,9 @@
+# Smart Image Sorter — dependencies
+# GUI framework (Qt for Python)
+PySide6>=6.6,<6.9
+
+# Image loading, metadata/EXIF, and thumbnail generation
+Pillow>=10.2
+
+# Send deleted images to the Recycle Bin instead of erasing them
+Send2Trash>=1.8
